@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/icons/shriradhakrishna-naam-jaap-sadhana-logo.svg" width="144" height="144" alt="Shriradhakrishna Naam Jaap Sadhana" />
+</p>
+
 # ॥ श्रीराधाकृष्ण: शरणम् ॥ 
 ### Shriradhakrishna Naam Jaap Sadhana
 A lightweight, **100% offline-capable, ad-free Progressive Web App (PWA)** for daily *Naam Jaap*, mantra meditation, *Naam Lekhan*, and *Sadhak Dainandini* self-reflection—packaged into a single self-contained HTML file with zero external dependencies.
@@ -77,7 +81,7 @@ This project is open-source and licensed under the [GNU AGPLv3](LICENSE) (or lat
 ---
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/shriradhakrishnasharnam-informatics/.github/main/assets/shriradhakrishnasharnam-informatics-logo.svg" width="72" alt="Shriradhakrishnasharnam Informatics" />
+  <img src="./assets/org/shriradhakrishnasharnam-informatics-logo.svg" width="56" height="56" alt="Shriradhakrishnasharnam Informatics" />
   <p><strong>An Initiative of Shriradhakrishnasharnam Informatics — Shriradhakrishna Software Ecosystem</strong><br/>
   <span>श्रीराधाकृष्णशरणम् इन्फॉर्मेटिक्स का एक उपक्रम • श्रीराधाकृष्णशरणम् इन्फॉर्मेटिक्स इत्यस्य उपक्रमः</span><br/>
   <strong>Jai Shriradhakrishna • जय श्रीराधाकृष्णः</strong></p>
