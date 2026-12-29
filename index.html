@@ -2131,6 +2131,28 @@
         document.getElementById('dynamic-manifest').href = URL.createObjectURL(blob);
       };
 
+      const baseUrl = window.location.href.split('#')[0].split('?')[0].replace(/\/[^/]*$/, '/');
+      const usePackagedIcons = () => {
+        document.getElementById('dynamic-favicon').href = './assets/icons/shriradhakrishna-naam-jaap-sadhana-icon.svg?v=20261229';
+        document.getElementById('dynamic-apple-icon').href = './assets/icons/apple-touch-icon.png?v=20261229';
+        const manifest = {
+          name: 'श्रीराधाकृष्ण नाम जप साधना — Shriradhakrishna Naam Jaap Sadhana',
+          short_name: 'श्रीराधाकृष्ण नाम जप',
+          start_url: baseUrl,
+          scope: baseUrl,
+          display: 'standalone',
+          background_color: '#120B07',
+          theme_color: '#B4341C',
+          icons: [
+            { src: baseUrl + 'assets/icons/shriradhakrishna-naam-jaap-sadhana-icon.svg', sizes: 'any', type: 'image/svg+xml', purpose: 'any' },
+            { src: baseUrl + 'assets/icons/icon-192.png', sizes: '192x192', type: 'image/png', purpose: 'any' },
+            { src: baseUrl + 'assets/icons/icon-512.png', sizes: '512x512', type: 'image/png', purpose: 'any maskable' }
+          ]
+        };
+        const blob = new Blob([JSON.stringify(manifest)], { type: 'application/json' });
+        document.getElementById('dynamic-manifest').href = URL.createObjectURL(blob);
+      };
+
       if (state.customBannerImg) {
         const img = new Image();
         img.onload = () => {
@@ -2144,10 +2166,10 @@
           ctx.strokeRect(18, 18, 476, 476);
           finish();
         };
-        img.onerror = () => drawDefaultIcon(ctx, finish);
+        img.onerror = usePackagedIcons;
         img.src = state.customBannerImg;
       } else {
-        drawDefaultIcon(ctx, finish);
+        usePackagedIcons();
       }
     }
 
