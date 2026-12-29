@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="assets/icons/shriradhakrishnasharnam-informatics-logo.svg" width="180" alt="Shriradhakrishnasharnam Informatics" />
-</p>
-
 # ॥ श्रीराधाकृष्ण: शरणम् ॥ 
 ### Shriradhakrishna Naam Jaap Sadhana
 A lightweight, **100% offline-capable, ad-free Progressive Web App (PWA)** for daily *Naam Jaap*, mantra meditation, *Naam Lekhan*, and *Sadhak Dainandini* self-reflection—packaged into a single self-contained HTML file with zero external dependencies.
@@ -14,7 +10,7 @@ A lightweight, **100% offline-capable, ad-free Progressive Web App (PWA)** for d
 
 ### 📿 Three Sacred Mantras
 - **द्वादशाक्षर महामंत्र** *(Dvādaśākṣara Mahamantra)*
-- **श्री राधा कृष्णः शरणम्** *(Shri Radha Krishnah Sharnam)*
+- **श्रीराधाकृष्णः शरणम्** *(Shri Radha Krishnah Sharnam)*
 - **राधे कृष्ण महामंत्र** *(Radhe Krishna Radhe Krishna Krishna Krishna Radhe Radhe / Radhe Shyam Radhe Shyam Shyam Shyam Radhe Radhe)*
 - Tracks individual daily counts, 108-bead mala completions, lifetime totals, and daily streaks locally in your browser (`localStorage`).
 
@@ -77,3 +73,12 @@ This project is open-source and licensed under the [GNU AGPLv3](LICENSE) (or lat
 <img width="1752" height="2336" alt="1000095755" src="https://github.com/user-attachments/assets/123b3caf-f927-4651-999f-3e0122f91c17" />
 
 # *॥ श्रीराधाकृष्णार्पणमस्तु ॥*
+
+---
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/shriradhakrishnasharnam-informatics/.github/main/assets/shriradhakrishnasharnam-informatics-logo.svg" width="72" alt="Shriradhakrishnasharnam Informatics" />
+  <p><strong>An Initiative of Shriradhakrishnasharnam Informatics — Shriradhakrishna Software Ecosystem</strong><br/>
+  <span>श्रीराधाकृष्णशरणम् इन्फॉर्मेटिक्स का एक उपक्रम • श्रीराधाकृष्णशरणम् इन्फॉर्मेटिक्स इत्यस्य उपक्रमः</span><br/>
+  <strong>Jai Shriradhakrishna • जय श्रीराधाकृष्णः</strong></p>
+</div>
